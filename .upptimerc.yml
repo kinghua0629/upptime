@@ -164,7 +164,7 @@ status-website:
       border-bottom: 1px solid var(--glass-border) !important;
     }
 
-        /* ========== 背景加遮罩，降低干扰 ========== */
+    /* ========== 背景加遮罩，降低干扰 ========== */
     body {
       background:
         linear-gradient(rgba(244, 247, 253, 0.55), rgba(244, 247, 253, 0.55)),
@@ -174,7 +174,7 @@ status-website:
       body {
         background:
           linear-gradient(rgba(11, 18, 32, 0.65), rgba(11, 18, 32, 0.65)),
-          url("https://cdn.jsdelivr.net/gh/kinghua0629/kinghua0629-blog-img/20260322123203741.webp") center / cover fixed !important;
+          url("https://cdn.jsdelivr.net/gh/kinghua0629/kinghua0629-blog-img/20260322123210872.webp") center / cover fixed !important;
       }
     }
 
