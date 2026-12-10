@@ -1,6 +1,6 @@
 [
   {
-    "name": "My landing page",
+    "name": "Landing Page",
     "url": "https://oscarhua0629.com",
     "icon": "https://icons.duckduckgo.com/ip3/oscarhua0629.com.ico",
     "slug": "my-landing-page",
@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.61%",
     "time": 206,
-    "timeDay": 120,
-    "timeWeek": 160,
-    "timeMonth": 216,
+    "timeDay": 216,
+    "timeWeek": 176,
+    "timeMonth": 219,
     "timeYear": 206,
     "dailyMinutesDown": {
       "2026-04-14": 35,
@@ -23,7 +23,7 @@
     }
   },
   {
-    "name": "My blog",
+    "name": "Blog",
     "url": "https://kinghua0629.com",
     "icon": "https://icons.duckduckgo.com/ip3/kinghua0629.com.ico",
     "slug": "my-blog",
@@ -34,8 +34,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.61%",
     "time": 234,
-    "timeDay": 123,
-    "timeWeek": 152,
+    "timeDay": 157,
+    "timeWeek": 156,
     "timeMonth": 204,
     "timeYear": 234,
     "dailyMinutesDown": {
@@ -47,7 +47,7 @@
     }
   },
   {
-    "name": "My discussion site",
+    "name": "Discussion",
     "url": "https://discussion.kinghua0629.com",
     "icon": "https://icons.duckduckgo.com/ip3/discussion.kinghua0629.com.ico",
     "slug": "my-discussion-site",
@@ -57,18 +57,18 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 512,
-    "timeDay": 315,
-    "timeWeek": 388,
-    "timeMonth": 359,
-    "timeYear": 512,
+    "time": 511,
+    "timeDay": 369,
+    "timeWeek": 392,
+    "timeMonth": 361,
+    "timeYear": 511,
     "dailyMinutesDown": {
       "2026-04-18": 48,
       "2026-04-17": 27
     }
   },
   {
-    "name": "My temporary email",
+    "name": "Temp Mail",
     "url": "https://mail.kinghua0629.com",
     "icon": "https://icons.duckduckgo.com/ip3/mail.kinghua0629.com.ico",
     "slug": "my-temporary-email",
@@ -78,11 +78,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.46%",
-    "time": 290,
-    "timeDay": 193,
-    "timeWeek": 231,
-    "timeMonth": 295,
-    "timeYear": 290,
+    "time": 289,
+    "timeDay": 206,
+    "timeWeek": 229,
+    "timeMonth": 292,
+    "timeYear": 289,
     "dailyMinutesDown": {
       "2026-04-18": 48,
       "2026-04-17": 27,
@@ -91,7 +91,7 @@
     }
   },
   {
-    "name": "My Tech Blog",
+    "name": "Tech Blog",
     "url": "https://blog.kinghua0629.com",
     "icon": "https://icons.duckduckgo.com/ip3/blog.kinghua0629.com.ico",
     "slug": "my-new-tech-blog",
@@ -101,11 +101,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 228,
-    "timeDay": 303,
-    "timeWeek": 234,
+    "time": 229,
+    "timeDay": 288,
+    "timeWeek": 238,
     "timeMonth": 291,
-    "timeYear": 228,
+    "timeYear": 229,
     "dailyMinutesDown": {}
   }
 ]
