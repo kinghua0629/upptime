@@ -125,7 +125,6 @@ status-website:
 
     /* ========== 背景：蓝色渐变光晕 ========== */
     body {
-      background:
       background: url("https://cdn.jsdelivr.net/gh/kinghua0629/kinghua0629-blog-img/20260322123203741.webp") center / cover fixed !important;
       min-height: 100vh;
     }
