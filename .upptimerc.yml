@@ -1,53 +1,57 @@
 # Change these first
-owner: kinghua0629 # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: kinghua0629
+repo: upptime
 
 sites:
-  - name: My landing page
+  - name: Landing Page
     url: https://oscarhua0629.com
     slug: my-landing-page
     type: globalping
     location: california
-  - name: My blog
+  - name: Blog
     url: https://kinghua0629.com
     slug: my-blog
     type: globalping
     location: california
-  - name: My discussion site
+  - name: Discussion
     url: https://discussion.kinghua0629.com
     slug: my-discussion-site
     type: globalping
     location: california
-  - name: My temporary email
+  - name: Temp Mail
     url: https://mail.kinghua0629.com
     slug: my-temporary-email
     type: globalping
     location: california
-  - name: My Tech Blog
+  - name: Tech Blog
     url: https://blog.kinghua0629.com
     slug: my-new-tech-blog
     type: globalping
     location: california
-  # - name: IPv6 test
-  #   url: forwardemail.net
-  #   port: 80
-  #   check: "tcp-ping"
-  #   ipv6: true
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
   cname: status.kinghua0629.com
-  # baseUrl: /your-repo-name
+  name: kinghua0629 Status
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Status Page
-  introTitle: "This is my status page."
-  introMessage: Check for my site uptime status! 
+  introTitle: "**All systems** at a glance"
+  introMessage: Live uptime and response times for my sites, checked automatically every few minutes.
   navbar:
     - title: Status
       href: /
+    - title: Blog
+      href: https://kinghua0629.com
     - title: GitHub
       href: https://github.com/kinghua0629/upptime
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+  links:
+    - rel: preconnect
+      href: https://fonts.googleapis.com
+    - rel: stylesheet
+      href: https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap
+  css: |
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      letter-spacing: -0.01em;
+    }
+    h1, h2, h3 { font-weight: 600; }
+    a { transition: opacity 0.15s ease; }
+    a:hover { opacity: 0.8; }
