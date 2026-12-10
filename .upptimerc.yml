@@ -55,3 +55,34 @@ status-website:
     h1, h2, h3 { font-weight: 600; }
     a { transition: opacity 0.15s ease; }
     a:hover { opacity: 0.8; }
+
+    /* 圆角：站点卡片、区块 */
+    article,
+    section article,
+    [class*="card"],
+    .changes article {
+      border-radius: 12px !important;
+      overflow: hidden;
+    }
+
+    /* 圆角：响应时间图表、图片 */
+    img,
+    svg,
+    canvas,
+    [class*="graph"] {
+      border-radius: 10px;
+    }
+
+    /* 圆角：按钮、标签、输入框 */
+    button,
+    input,
+    select,
+    .tag,
+    [class*="badge"] {
+      border-radius: 8px !important;
+    }
+
+    /* 卡片之间留一点间距，圆角会更明显 */
+    article {
+      margin-bottom: 12px;
+    }
